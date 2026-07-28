@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.sync_lead_status_to_pipeline() FROM PUBLIC, anon, authenticated;

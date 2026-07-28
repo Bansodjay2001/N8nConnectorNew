@@ -1,0 +1,19 @@
+[build]
+  command = "npm run build"
+  publish = "dist/client"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Set these in the Netlify UI (Site configuration -> Environment variables) instead of
+# committing secrets here:
+#   SUPABASE_URL
+#   SUPABASE_PUBLISHABLE_KEY
+#   SUPABASE_PROJECT_ID
+#   SUPABASE_SERVICE_ROLE_KEY   (secret - server-side only)
+#   VITE_SUPABASE_URL
+#   VITE_SUPABASE_PUBLISHABLE_KEY
+#   VITE_SUPABASE_PROJECT_ID
+#   N8N_INTAKE_SECRET           (secret - shared with your n8n workflow)
+#   N8N_INTAKE_SECRET1          (secret - optional second key, for rotation)
+# See README.md for details.
